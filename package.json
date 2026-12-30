@@ -1,0 +1,16 @@
+{
+  "name": "pitchcraft-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PitchCraft AI — Single-service deployment root (Express API + built React SPA)",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "npm --prefix server install && npm --prefix client install --include=dev && npm --prefix client run build",
+    "start": "node server/src/index.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev"
+  }
+}
